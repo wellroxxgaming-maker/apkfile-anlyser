@@ -1,0 +1,6 @@
+{
+  "name": "APK Forge",
+  "description": "Streaming offline APK, XAPK, OBB, and ZIP game asset analyzer and extractor that separates graphics, animations, 3D vehicles, code, web assets, native C++ libraries, shaders, colors, and audio into organized internal storage folders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

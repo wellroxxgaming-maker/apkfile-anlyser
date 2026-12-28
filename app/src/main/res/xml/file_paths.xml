@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-files-path
+        name="extracted_files"
+        path="Extracted/" />
+    <files-path
+        name="internal_extracted"
+        path="Extracted/" />
+    <cache-path
+        name="shared_cache"
+        path="shared/" />
+</paths>

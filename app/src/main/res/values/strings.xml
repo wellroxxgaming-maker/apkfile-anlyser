@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">APK Forge</string>
+    <string name="nav_forge">Forge</string>
+    <string name="nav_analyze">Analyze</string>
+    <string name="nav_extracted">Vault</string>
+    <string name="nav_sdk">SDK &amp; CI</string>
+    <string name="cd_hero_illustration">APK Forge asset separation illustration</string>
+    <string name="cd_empty_vault">Organized extracted folders illustration</string>
+    <string name="action_select_apk">Select APK / Game Archive</string>
+    <string name="action_extract_all">Extract All Categories</string>
+    <string name="action_extract_selected">Extract Selected</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_choose_folder">Choose Folder</string>
+    <string name="action_copy_yaml">Copy YAML</string>
+    <string name="action_share_yaml">Export YAML</string>
+</resources>
